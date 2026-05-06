@@ -8,7 +8,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nitin-agarwal)
 [![Location](https://img.shields.io/badge/📍_Noida,_India-Open_to_Remote-6f42c1?style=for-the-badge)](mailto:ntnagarwal27@gmail.com)
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=6f42c1)
 
 </div>
 
