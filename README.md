@@ -116,7 +116,7 @@ const nitin = {
 
 | Period | Company | Role | Highlight |
 |--------|---------|------|-----------|
-| **Current** | Ascend Project | Full Stack Engineer · Tech Lead | Jira MCP + Figma MCP + TDD + 30 devs |
+| **Current** | Magic Software(Ascend)| Full Stack Engineer · Tech Lead | Jira MCP + Figma MCP + TDD + 30 devs |
 | 2020 – 2024 | Magic Software (Builder.ai) | Senior Engineer · Tech Lead | AI-native platform · 50K+ users |
 | 2018 – 2020 | QA Infotech | Senior Engineer · Team Lead | OTT · SportsTech · EdTech mobile |
 | 2015 – 2018 | Afore Technical Services | Mobile Developer · UI Lead | IONIC · AngularJS · ClassGenie |
